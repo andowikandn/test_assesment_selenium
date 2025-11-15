@@ -1,0 +1,4 @@
+python
+selenium
+allure-pytest
+pytest
